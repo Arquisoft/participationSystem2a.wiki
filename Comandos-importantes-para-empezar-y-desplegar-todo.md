@@ -25,3 +25,13 @@ bin\kafka-console-producer.bat --broker-list localhost:9092 --topic test
 recibir mensajes
 
 bin\kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic test --from-beginning
+
+
+
+
+
+** Cambiar puertos **
+
+ParticipationSystem -> localhost:8080
+
+Dashboard -> localhost:8090

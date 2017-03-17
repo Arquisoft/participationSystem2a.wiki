@@ -1,11 +1,11 @@
 Comandos importantes:
 
-Descargar kafka y primeras instrucciones:
+**Descargar kafka y primeras instrucciones:**
 
 https://www.apache.org/dyn/closer.cgi?path=/kafka/0.10.2.0/kafka_2.11-0.10.2.0.tgz
 
 
-Desde el directorio kafka
+**Desde el directorio kafka**
 
 bin\windows\zookeeper-server-start.bat config\zookeeper.properties
 
@@ -16,7 +16,7 @@ mvn spring-boot:run
 
 mvn test
 
-Para comprobar que está todo funcionando (con el puerto que toque)
+**Para comprobar que está todo funcionando (con el puerto que toque)**
 
 enviar mensajes
 

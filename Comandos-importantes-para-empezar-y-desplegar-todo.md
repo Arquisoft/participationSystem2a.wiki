@@ -28,11 +28,11 @@ mvn test
 
 enviar mensajes
 
-bin\kafka-console-producer.bat --broker-list localhost:9092 --topic test
+bin\kafka-console-producer.bat --broker-list localhost:9092 --topic exampleTest
 
 recibir mensajes
 
-bin\kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic test --from-beginning
+bin\kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic exampleTest --from-beginning --zookeeper localhost:2181
 
 
 ***

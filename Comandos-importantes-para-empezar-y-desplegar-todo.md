@@ -38,7 +38,7 @@ bin\kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic test --
 ***
 
 
-**Cambiar puertos**
+**Puertos donde se despliega**
 
 ParticipationSystem -> localhost:8080
 

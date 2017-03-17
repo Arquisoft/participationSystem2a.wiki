@@ -1,6 +1,8 @@
 Comandos importantes:
 
 **Descargar kafka y primeras instrucciones:**
+***
+
 
 https://www.apache.org/dyn/closer.cgi?path=/kafka/0.10.2.0/kafka_2.11-0.10.2.0.tgz
 

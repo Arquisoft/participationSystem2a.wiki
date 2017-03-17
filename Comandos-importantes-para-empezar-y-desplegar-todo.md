@@ -15,3 +15,9 @@ Desde el directorio de proyecto para desplegar sobre kafka (tarda la primera vez
 mvn spring-boot:run
 
 mvn test
+
+Para comprobar que está todo funcionando (con el puerto que toque)
+enviar mensajes
+bin\kafka-console-producer.bat --broker-list localhost:9092 --topic test
+recibir mensajes
+bin\kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic test --from-beginning
